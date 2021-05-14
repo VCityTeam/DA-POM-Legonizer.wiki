@@ -67,7 +67,7 @@
           * On calcule la différence de hauteur entre les faces
           * On la découpe en fonction du nombre de part que l'utilisateur souhaite découper
           <p align="center">
-          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=30% >
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=30% >
           </p>
 
       * **mode 1** 
@@ -75,7 +75,7 @@
           * On lie une case a une deuxième si elles ont une hauteur différente
 
           <p align="center">
-          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=30% >
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=30% >
           </p>
     * ### UV
       Le maillage est différencié en 2 types de matériaux : 
