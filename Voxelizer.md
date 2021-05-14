@@ -25,6 +25,15 @@
     | Nom de fichier en sortie de la heigtmap (.csv) | oui | std::string | output/heightmap.csv| fileNameCSV
     | Nom de fichier en sortie (.obj) | oui | std::string | output/result.obj | outPutFileName
 
+  * ## Debug
+
+    Le module intègre également le paramètre debug, qui permet d'afficher plus de détails lors de son fonctionnement. 
+
+      ### Exemples : 
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml -debug --voxelizer 100 100 50 1 1 ``` 
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --debug --voxelizer 100 100 50 1 1 output/heightmap.csv ```
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --debug --voxelizer 100 100 50 1 1 output/heightmap.csv output/result.obj ```
+
   * ## Fonctionnement 
 
     * ### Principe
@@ -74,7 +83,7 @@
     
 ## Perfomances 
 
- * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles.
+ * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
 
 
 
