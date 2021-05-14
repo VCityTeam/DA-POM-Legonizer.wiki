@@ -45,6 +45,9 @@
     * ### Principe
 
       On execute des lancés de rayon de manière quadrillé sur les triangles. A partir de cela nous pouvons avoir une heightmap indiquant le point le plus haut de chaque cube. Nous effectuons un nouveaux maillage a partir de cette heightmap pour enfin la transformer en un fichier .obj de manière voxelisé.
+      <p align="center">
+      <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/propaint.png" width=80% >
+      </p>
 
     * ### Lien avec triangulation 
         Le module triangulate nous permet de calculer les bornes du modele ```.gml``` pour savoir a partir de quelles positions l'algorithme doit lancer les rayons. L'utilisateur n'a plus qu'a décider combien de rayons il souhaite utiliser sur l'axe X et sur l'axe Y. Enfin la hauteur est aussi calculé, l'utilisateur peut le selectionner le nombres de pas qu'il souhaite sur l'axe vertical
