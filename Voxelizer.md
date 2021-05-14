@@ -94,6 +94,7 @@
 ## Limites
 
  * Les faces verticales du mode 0 créent leur propres vertex, il peut donc y avoir des doublons de vertex.
+ * Il n'est pas possible de choisir un angle de la height map, elle se place automatiquement dans l'axe du repère du fichier .GML
 
 ## Perfomances 
 
