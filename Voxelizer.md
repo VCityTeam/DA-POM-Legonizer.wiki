@@ -99,7 +99,7 @@
 
 ## Perfomances 
 
- * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
+ * Le point faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
 
 
 
