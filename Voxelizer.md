@@ -21,7 +21,7 @@
     
   * ## Paramètres
   
-    | Options | optionnel | type | par défaut | Commande |
+    | Options | optionnel | type | par défaut | données membre |
     | --- | --- | --- | --- | --- |
     | Nombre de lancés de rayons de X | non | int | 100 | mapSizeX |
     | Nombre de lancés de rayons de Y | non | int | 100 | mapSizeY |
