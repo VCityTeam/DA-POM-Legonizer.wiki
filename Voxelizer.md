@@ -14,8 +14,8 @@
     ```
     ### Exemples : 
       * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 ``` 
-      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/heightmap.csv ```
-      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/heightmap.csv output/result.obj ```
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/result.obj ```
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/result.obj output/heightmap.csv  ```
   
 
     
@@ -28,8 +28,9 @@
     | Nombre de découpage en hauteur | non | int | 1 | horizontalStep |
     | Mode de remaillage | non | int | 1 | gridmode|
     | Matériaux différents pour le sol et les bâtiments | non | bool | 1 | material |
-    | Nom de fichier en sortie de la heigtmap (.csv) | oui | std::string | output/heightmap.csv| fileNameCSV
     | Nom de fichier en sortie (.obj) | oui | std::string | output/result.obj | outPutFileName
+    | Nom de fichier en sortie de la heigtmap (.csv) | oui | std::string | output/heightmap.csv| fileNameCSV
+
 
   * ## Debug
 
