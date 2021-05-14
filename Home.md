@@ -1,6 +1,8 @@
 # Projet Legonizer
 
-Welcome to the DA-POM-Legonizer wiki!
+Supervisors : 
+* Gilles GESQUIERE (Gilles.Gesquiere@univ-lyon2.fr)
+* Corention GAUTIER (corentin.gautier@universite-lyon.fr)
 
 ## Documentation détaillée des modules
 
