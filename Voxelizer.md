@@ -83,7 +83,7 @@
          * Le Raycast provenant de 3DUSE et adapté pour être intégré dans notre application
          * Notre code qui permet d'établir une nouvelle structure de données et utiliser le raycast
 
-      Voici ci-dessous le diagramme du voxelizer :
+      Voici ci-dessous le diagramme UML du voxelizer :
       <p align="center">
           <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLVoxelizer.png" width=100% >
           </p>
