@@ -13,7 +13,7 @@ Le but de ce module est de créer une liste de triangle à partir d'un fichier .
 Une fois le fichier parsé nous obtenons un objet `CityModel`. Cet objet nous allons le parcourir jusqu’au polygone comme vous pouvez le voir ci-dessous. À partir du `Polygon` nous allons utiliser les sommets (`vertices`) ainsi que les indices de sommets pour construire nos triangles afin de les ajouter notre liste de triangle.
 </br>
     <p align="center">
-    <img src="https://github.com/VCityTeam/DA-POM-Legonizer/blob/main/documentation/screenshots/triangulate/schema.png" width=40%>
+    <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/schema.png" width=40%>
     </p>
 
 ## Fonctions
@@ -29,13 +29,13 @@ Une fois le fichier parsé nous obtenons un objet `CityModel`. Cet objet nous al
 
    <p align="center">Mairie de Vaulx-en-Velin</p>
    <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/blob/main/documentation/screenshots/triangulate/MAIRIE_VAULX_EN_VELIN.PNG" width=50% >
+   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/MAIRIE_VAULX_EN_VELIN.PNG" width=50% >
    </p>
    <p align="center">Eglise d'ecully</p>
    <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/blob/main/documentation/screenshots/triangulate/EGLISE_ECULLY.PNG" width=50%>
+   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/EGLISE_ECULLY.PNG" width=50%>
    </p>
    <p align="center">Villeurbanne</p>
    <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/blob/main/documentation/screenshots/triangulate/Villeurbanne.PNG" width=50%>
+   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Villeurbanne.PNG" width=50%>
    </p>
