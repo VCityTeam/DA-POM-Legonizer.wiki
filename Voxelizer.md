@@ -1,6 +1,13 @@
 # Voxelizer
 
-  * ## Exécution
+  * ## Objectifs
+    Le but de ce module est de transformer les données 3D triangulés en un modèle [voxelisé](https://fr.wikipedia.org/wiki/Voxel). Il existe plusieurs paramètres pour que l'utilisateur puisse décider de la taille de la grille. Il reste toutefois simple d'utilisation.</br>
+
+       <p align="center">
+       <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/nbrays.png" width=100% >
+       </p>
+
+ * ## Exécution
     ```sh
     cd DA-POM-Legonizer/x64/Debug
     ./<executable> [MYFILE.gml] --voxelizer[OPTIONS] 
@@ -10,8 +17,7 @@
       * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/heightmap.csv ```
       * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 50 1 1 output/heightmap.csv output/result.obj ```
   
-  * ## Objectifs
-    Le but de ce module est de transformer les données 3D en un modèle [voxelisé](https://fr.wikipedia.org/wiki/Voxel).
+
     
   * ## Paramètres
   
@@ -47,11 +53,17 @@
 
       Les vertex de la face du haut (RectangleFace.top dans notre structure de données) utilisent les vertex de leur précédent voisin dans la colonne ou dans la ligne pour optimiser la taille des données et éviter les doublons.
 
+      Il existe 2 modes de remaillages différents : 
+      <p align="center">
+         <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Modes.png" width=80% >
+      </p>
+
+
       * **mode 0** (voir schéma ci dessous) :
           * On calcule la différence de hauteur entre les faces
           * On la découpe en fonction du nombre de part que l'utilisateur souhaite découper
           <p align="center">
-          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=50% >
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=25% >
           </p>
 
       * **mode 1** 
@@ -59,12 +71,12 @@
           * On lie une case a une deuxième si elles ont une hauteur différente
 
           <p align="center">
-          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=50% >
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=25% >
           </p>
     * ### UV
-        Le maillage est différencié en 2 types de matériaux : 
-            * Un matériau pour le sol
-            * Un matériau pour les batiments
+      Le maillage est différencié en 2 types de matériaux : 
+         * Un matériau pour le sol
+         * Un matériau pour les batiments
 
     * ### Architecture
       Les fichiers ajoutés se sépare en deux catégories principales : 
@@ -78,9 +90,8 @@
 
 ## Limites
 
- * Les faces verticales du mode 0 créer leur propres vertex, il peut donc y avoir des doublons de vertex
+ * Les faces verticales du mode 0 créent leur propres vertex, il peut donc y avoir des doublons de vertex.
 
-    
 ## Perfomances 
 
  * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
