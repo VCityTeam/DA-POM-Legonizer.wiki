@@ -41,10 +41,17 @@
       * **mode 0** (voir schéma ci dessous) :
           * On calcule la différence de hauteur entre les faces
           * On la découpe en fonction du nombre de part que l'utilisateur souhaite découper
+          <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=50% >
+          </p>
 
       * **mode 1** 
           * On calcule la différence de hauteur entre les faces
           * On lie une case a une deuxième si elles ont une hauteur différente
+
+          <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=50% >
+          </p>
     * ### UV
         Le maillage est différencié en 2 types de matériaux : 
             * Un matériau pour le sol
@@ -55,7 +62,10 @@
          * Le Raycast provenant de 3DUSE et adapté pour être intégré dans notre application
          * Notre code qui permet d'établir une nouvelle structure de données et utiliser le raycast
 
-      Voici ci-dessous le diagramme du voxelizer
+      Voici ci-dessous le diagramme du voxelizer :
+      <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLVoxelizer.png" width=100% >
+          </p>
 
 ## Limites
 
