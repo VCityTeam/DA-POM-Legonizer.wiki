@@ -25,6 +25,15 @@
     | Nom de fichier en sortie de la heigtmap (.csv) | oui | std::string | output/heightmap.csv| fileNameCSV
     | Nom de fichier en sortie (.obj) | oui | std::string | output/result.obj | outPutFileName
 
+  * ## Debug
+
+    Le module intègre également le paramètre debug, qui permet d'afficher plus de détails lors de son fonctionnement. 
+
+      ### Exemples : 
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml -debug --voxelizer 100 100 50 1 1 ``` 
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --debug --voxelizer 100 100 50 1 1 output/heightmap.csv ```
+      * ``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --debug --voxelizer 100 100 50 1 1 output/heightmap.csv output/result.obj ```
+
   * ## Fonctionnement 
 
     * ### Principe
@@ -41,10 +50,17 @@
       * **mode 0** (voir schéma ci dessous) :
           * On calcule la différence de hauteur entre les faces
           * On la découpe en fonction du nombre de part que l'utilisateur souhaite découper
+          <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode0.png" width=50% >
+          </p>
 
       * **mode 1** 
           * On calcule la différence de hauteur entre les faces
           * On lie une case a une deuxième si elles ont une hauteur différente
+
+          <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/mode1.png" width=50% >
+          </p>
     * ### UV
         Le maillage est différencié en 2 types de matériaux : 
             * Un matériau pour le sol
@@ -55,7 +71,10 @@
          * Le Raycast provenant de 3DUSE et adapté pour être intégré dans notre application
          * Notre code qui permet d'établir une nouvelle structure de données et utiliser le raycast
 
-      Voici ci-dessous le diagramme du voxelizer
+      Voici ci-dessous le diagramme du voxelizer :
+      <p align="center">
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLVoxelizer.png" width=100% >
+          </p>
 
 ## Limites
 
@@ -64,7 +83,7 @@
     
 ## Perfomances 
 
- * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles.
+ * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
 
 
 
