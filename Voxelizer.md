@@ -31,6 +31,9 @@
 
       On execute des lancés de rayon de manière quadrillé sur les triangles. A partir de cela nous pouvons avoir une heightmap indiquant le point le plus haut de chaque cube. Nous effectuons un nouveaux maillage a partir de cette heightmap pour enfin la transformer en un fichier .obj de manière voxelisé.
 
+    * ### Lien avec triangulation 
+        Le module triangulate nous permet de calculer les bornes du modele ```.gml``` pour savoir a partir de quelles positions l'algorithme doit lancer les rayons. L'utilisateur n'a plus qu'a décider combien de rayons il souhaite utiliser sur l'axe X et sur l'axe Y. Enfin la hauteur est aussi calculé, l'utilisateur peut le selectionner le nombres de pas qu'il souhaite sur l'axe vertical
+
     * ### Agencement des faces (gridMode)
 
       Les vertex de la face du haut (RectangleFace.top dans notre structure de données) utilisent les vertex de leur précédent voisin dans la colonne ou dans la ligne pour optimiser la taille des données et éviter les doublons.
@@ -54,8 +57,14 @@
 
       Voici ci-dessous le diagramme du voxelizer
 
+## Limites
+
+ * Les faces verticales du mode 0 créer leur propres vertex, il peut donc y avoir des doublons de vertex
 
     
+## Perfomances 
+
+ * Le points faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles.
 
 
 
