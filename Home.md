@@ -8,3 +8,4 @@ Supervisors :
 
  * ### [Voxelizer](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Voxelizer)
  * ### [Triangulate](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Triangulate)
+ * ### [Heightmap](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Heightmap)
