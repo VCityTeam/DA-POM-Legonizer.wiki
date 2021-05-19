@@ -36,4 +36,10 @@
 
   Pour print la structure de donnée dans un fichier 3D, on parcours la liste des cubes en 3 dimensions. On peut ainsi facilement faire étage par étage pour établir un mode d'emploi de la construction. Si nous avons définie les legos au préalable, nous pouvons parcourir cette liste qui contient l'ensemble des cubes.
 
+* Architecture 
+
+   <p align="center">
+   <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLlegonizer.png" width=80% >
+   </p>
+
 
