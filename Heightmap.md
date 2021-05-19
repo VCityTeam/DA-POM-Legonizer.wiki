@@ -53,14 +53,6 @@
           <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLraycast.png" width=100% >
           </p>
 
-## Limites
-
-Possibilités de fonctionnalités sur le voxelizer.
- * Les faces verticales du mode 0 créent leur propres vertex, il peut donc y avoir des doublons de vertex.
- * Il n'est pas possible de choisir un angle de la height map, elle se place automatiquement dans l'axe du repère du fichier .GML
-
-Nous aurions pu revoir l'ensemble de la structure du voxelizer, une [documentation](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Limites) est dédiée a ce sujet.
-
 ## Perfomances 
 
  * Les lancers de rayons sont assez couteux en terme d'utilisation de processeur. Cela rend la construction de la heightmap d'un quartier de Lyon très compliqué.
