@@ -89,7 +89,7 @@
 
       Voici ci-dessous le diagramme UML du voxelizer :
       <p align="center">
-          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLVoxelizer.png" width=100% >
+          <img src="https://github.com/VCityTeam/DA-POM-Legonizer/wiki/UMLVoxelizer.png" width=60% >
           </p>
 
 ## Limites
