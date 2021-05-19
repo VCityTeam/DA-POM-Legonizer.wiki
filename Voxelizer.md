@@ -94,12 +94,15 @@
 
 ## Limites
 
+Possibilités de fonctionnalités sur le voxelizer.
  * Les faces verticales du mode 0 créent leur propres vertex, il peut donc y avoir des doublons de vertex.
  * Il n'est pas possible de choisir un angle de la height map, elle se place automatiquement dans l'axe du repère du fichier .GML
 
+Nous aurions pu revoir l'ensemble de la structure du voxelizer, une [documentation](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Limites) est dédiée a ce sujet.
+
 ## Perfomances 
 
- * Le point faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus.
+ * Le point faible de la voxelisation par lancés de rayons est la performance. En effet, sur le modèle d'une ville, si l'on souhaite une précision correct, il faut un nombre très élevés de lancés de rayons et le modèle comporte beaucoup de triangles. La partie lancés de rayon va ainsi ralentir considérablement le processus. 
 
 
 
