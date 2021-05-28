@@ -10,4 +10,4 @@ Supervisors :
  * ### [Triangulate](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Triangulate)
  * ### [Heightmap](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Heightmap)
 
-## [Limites](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Limites)
+### [Limites](https://github.com/VCityTeam/DA-POM-Legonizer/wiki/Limites)
